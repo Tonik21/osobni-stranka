@@ -21,5 +21,5 @@ Nasazená verze: (doplním v kroku 6)
 | prefers-color-scheme: dark |Při zapnutém tmavém režimu systému se přepne pozadí stránky na tmavé, text a odkazy na světlé barvy a přizpůsobí se také karty. Prohlížeč upraví i posuvníky a formulářové prvky, aby stránka neoslňovala při používání ve tmě. |
 | prefers-contrast: more | Použijí se barvy na úrovni AAA, plná pozadí, výraznější okraje a podtržené odkazy (i v kombinaci s tmavým režimem), aby se stránka lépe četla lidem se slabším zrakem. |
 | prefers-reduced-motion: reduce | Vypne animaci karet, plynulé rolování i přechody barev v navigaci, protože lidem s vestibulárními potížemi může pohyb na obrazovce způsobovat závratě nebo nevolnost. |
-| prefers-reduced-transparency: reduce | |
-| forced-colors: active | |
+| prefers-reduced-transparency: reduce | Karty dostanou plné pozadí a okraje bez průhlednosti a vypne se rozostření pozadí (i v tmavém režimu), protože průhledné vrstvy zhoršují čitelnost lidem se slabším zrakem nebo s potížemi se soustředěním. |
+| forced-colors: active | Prohlížeč nahradí barvy systémovými (např. kontrastní motivy ve Windows), proto mají karty a skip link okraj v systémové barvě a odkazy v navigaci při najetí i fokusu obrys v barvě `Highlight`, aby nic nebylo vidět jen díky barvě pozadí. Na stránce nejsou tlačítka; jako tlačítka se chovají odkazy navigace a skip link, které mají okraj nebo obrys. |
