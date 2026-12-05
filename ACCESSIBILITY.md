@@ -16,10 +16,10 @@ klávesnicí, se zoomem 200 % a 400 % a se čtečkou obrazovky NVDA.
 
 | Problém | Jak jsem ho našel | Oprava (commit) | Kritérium WCAG |
 | --- | --- | --- | --- |
-| Alt texty obrázků nepopisovaly obsah a byly bez diakritiky („ja za par let“, „kocka ktera je ten gif“, „Snimek obrazovky repozitare“) | WAVE (Alerts) a ruční kontrola | `TODO` | 1.1.1 |
-| Anglické slovo „Vibecoded“ v českém textu nemělo `lang="en"`, čtečka ho četla česky | Ruční kontrola, poslech v NVDA | `TODO` | 3.1.2 |
-| Tabulka dovedností při šířce 320 px (zoom 400 %) přetékala doprava a stránka se musela posouvat vodorovně | Zoom 400 % / zúžení okna na 320 px | `TODO` | 1.4.10, 1.4.12 |
-| Neplatná hodnota `<meta name="color-scheme" content="lightdark">` (chyběla mezera), prohlížeč ji ignoroval | Validátor W3C / ruční kontrola | `TODO` | 1.4.3 (správné barvy formulářových prvků a posuvníků v tmavém režimu) |
+| Alt texty obrázků nepopisovaly obsah a byly bez diakritiky („ja za par let“, „kocka ktera je ten gif“, „Snimek obrazovky repozitare“) | WAVE (Alerts) a ruční kontrola | `7aac54f` | 1.1.1 |
+| Anglické slovo „Vibecoded“ v českém textu nemělo `lang="en"`, čtečka ho četla česky | Ruční kontrola, poslech v NVDA | `38aa0ec` | 3.1.2 |
+| Tabulka dovedností při šířce 320 px (zoom 400 %) přetékala doprava a stránka se musela posouvat vodorovně | Zoom 400 % / zúžení okna na 320 px | `e141d49` | 1.4.10, 1.4.12 |
+| Neplatná hodnota `<meta name="color-scheme" content="lightdark">` (chyběla mezera), prohlížeč ji ignoroval | Validátor W3C / ruční kontrola | `2ed9486` | 1.4.3 (správné barvy formulářových prvků a posuvníků v tmavém režimu) |
 
 ## Test media rules
 
