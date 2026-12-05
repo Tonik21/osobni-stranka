@@ -1,3 +1,85 @@
+:root {
+  --bg: #ffffff;
+  --surface: rgba(255, 255, 255, 0.7);
+  --text: #1e293b;
+  --primary: #2563eb;
+  --link: #1d4ed8;
+  --border: #94a3b8;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  background: var(--bg);
+  color: var(--text);
+}
+
+a {
+  color: var(--link);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -5rem;
+  z-index: 10;
+  padding: 0.5rem 1rem;
+  background: var(--text);
+  color: var(--bg);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+:focus-visible {
+  outline: 0.2rem solid var(--primary);
+  outline-offset: 0.2rem;
+}
+
+.card {
+  background: var(--surface);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border);
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  margin-block: 1rem;
+  animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #121826;
+    --surface: rgba(255, 255, 255, 0.08);
+    --text: #f1f5f9;
+    --primary: #60a5fa;
+    --link: #93c5fd;
+    --border: rgba(255, 255, 255, 0.18);
+  }
+}
+
 @media (min-width: 40em) {
   main {
     max-width: 45rem;
@@ -23,16 +105,7 @@
   }
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    color-scheme: dark;
-    --bg: #121820;
-    --surface: #1e2935;
-    --text: #f1f5f9;
-    --primary: #8bbcff;
-    --border: #526273;
-  }
-}
+
 
 @media (prefers-contrast: more) {
   * {
