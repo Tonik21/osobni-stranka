@@ -203,9 +203,20 @@ nav a:focus-visible {
 
 
 @media (prefers-reduced-transparency: reduce) {
+  :root {
+    --surface: #f1f5f9;
+  }
+
   * {
     backdrop-filter: none !important;
-    opacity: 1;
+  }
+}
+
+
+@media (prefers-color-scheme: dark) and (prefers-reduced-transparency: reduce) {
+  :root {
+    --surface: #252a37;
+    --border: #3d424d;
   }
 }
 
