@@ -143,18 +143,42 @@ nav a {
 }
 
 
+
 @media (prefers-contrast: more) {
+  :root {
+    --link: #17408b;
+    --surface: #ffffff;
+    --border: #1e293b;
+  }
+
   * {
     border-color: currentColor;
+    background-image: none;
   }
 
   a {
     text-decoration: underline;
   }
 
+  .card {
+    border-width: 0.2rem;
+  }
+
   :focus-visible {
     outline: 0.2rem solid currentColor;
     outline-offset: 0.2rem;
+  }
+}
+
+
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --bg: #000000;
+    --surface: #121826;
+    --text: #ffffff;
+    --link: #a8c7ff;
+    --primary: #ffffff;
+    --border: #ffffff;
   }
 }
 
