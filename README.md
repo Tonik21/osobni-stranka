@@ -9,9 +9,16 @@ Nasazená verze: (doplním v kroku 6)
 
 ## Media rules
 
-| Pravidlo | Co se mění a proč |
+
+### Zlomy šířky okna
+
+| Šířka | Co se změní |
 | --- | --- |
-| min-width (šířka okna) | |
+| základ (mobil) | Navigace zobrazuje odkazy pod sebou… |
+| 40em | Navigace se změní na vodorovnou… |
+| 60em | Projekty se zobrazí ve dvou sloupcích… |
+| 80em | Projekty se zobrazí ve třech sloupcích… |
+
 | prefers-color-scheme: dark | |
 | prefers-contrast: more | |
 | prefers-reduced-motion: reduce | |
