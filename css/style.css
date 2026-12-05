@@ -230,12 +230,16 @@ nav a:focus-visible {
     color: LinkText;
   }
 
-  
-  nav a:hover {
-    outline: 1px solid LinkText;
+  nav a:hover,
+  nav a:focus-visible {
+    outline: 0.2rem solid Highlight;
+  }
+
+  .skip-link {
+    border: 0.1rem solid ButtonText;
   }
 
   .card {
-    border: 1px solid CanvasText;
+    border: 0.1rem solid CanvasText;
   }
 }
